@@ -13,8 +13,8 @@
         <mxCell id="CJ7bkgeF3ZADLWzsxpMO-1" value="原始PDF" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="593.5" y="90" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="CJ7bkgeF3ZADLWzsxpMO-3" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="352" y="195" width="120" height="60" as="geometry" />
+        <mxCell id="CJ7bkgeF3ZADLWzsxpMO-3" value="MinerU解析产物" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="593.5" y="185" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
