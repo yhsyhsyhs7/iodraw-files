@@ -7,11 +7,11 @@
         <mxCell id="CJ7bkgeF3ZADLWzsxpMO-0" value="M1&lt;br&gt;PDF解析、文档树构建" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="92" y="73" width="151" height="151" as="geometry" />
         </mxCell>
-        <mxCell id="CJ7bkgeF3ZADLWzsxpMO-2" value="MinIO" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="CJ7bkgeF3ZADLWzsxpMO-2" value="MinIO" style="whiteSpace=wrap;html=1;aspect=fixed;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="556" y="68" width="195" height="195" as="geometry" />
         </mxCell>
         <mxCell id="CJ7bkgeF3ZADLWzsxpMO-1" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="593.5" y="109" width="120" height="60" as="geometry" />
+          <mxGeometry x="597" y="59" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
